@@ -1,0 +1,128 @@
+.terminal-page {
+    height: 100%;
+    padding: 16px;
+}
+
+.terminal-page.empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f2f5;
+}
+
+.terminal-page .empty-state {
+    text-align: center;
+    color: #8c8c8c;
+}
+
+.terminal-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.terminal-card .ant-card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.terminal-output {
+    flex: 1;
+    overflow-y: auto;
+    background: #1e1e1e;
+    border-radius: 4px;
+    padding: 16px;
+    margin-bottom: 16px;
+    font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.terminal-welcome {
+    color: #52c41a;
+}
+
+.terminal-welcome p {
+    margin: 8px 0;
+}
+
+.terminal-welcome kbd {
+    background: #333;
+    border: 1px solid #555;
+    border-radius: 3px;
+    padding: 2px 6px;
+    font-size: 12px;
+}
+
+.terminal-entry {
+    margin-bottom: 16px;
+}
+
+.terminal-command {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.terminal-prompt {
+    color: #52c41a;
+    margin-right: 8px;
+    font-weight: 600;
+}
+
+.terminal-command-text {
+    color: #ffffff;
+    flex: 1;
+}
+
+.terminal-time {
+    color: #8c8c8c;
+    font-size: 11px;
+    margin-left: 8px;
+}
+
+.terminal-result {
+    margin-left: 24px;
+}
+
+.terminal-success {
+    color: #ffffff;
+    margin: 0;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.terminal-error {
+    color: #ff4d4f;
+}
+
+.terminal-execution-time {
+    color: #8c8c8c;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.terminal-input {
+    border-top: 1px solid #f0f0f0;
+    padding-top: 16px;
+}
+
+.terminal-input-prompt {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 12px;
+    background: #f5f5f5;
+    border: 1px solid #d9d9d9;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+    color: #52c41a;
+    font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+    font-weight: 600;
+    height: 32px;
+}
+
+.terminal-input .ant-input {
+    font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+}

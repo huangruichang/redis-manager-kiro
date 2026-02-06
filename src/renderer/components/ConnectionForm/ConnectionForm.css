@@ -1,0 +1,11 @@
+.connection-form .ant-form-item {
+    margin-bottom: 16px;
+}
+
+.connection-form .ant-space {
+    width: 100%;
+}
+
+.connection-form .ant-divider {
+    margin: 16px 0;
+}

@@ -1,0 +1,32 @@
+.key-viewer {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.key-viewer.empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.key-viewer .empty-state {
+    text-align: center;
+    color: #8c8c8c;
+    font-size: 16px;
+}
+
+.key-viewer .key-name {
+    font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.key-viewer .ant-card-body {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.key-value-editor {
+    margin-top: 16px;
+}

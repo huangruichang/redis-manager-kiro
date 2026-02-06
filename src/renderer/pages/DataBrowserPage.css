@@ -1,0 +1,25 @@
+.data-browser-page {
+    height: 100%;
+    padding: 16px;
+}
+
+.data-browser-page.empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f2f5;
+}
+
+.data-browser-page .empty-state {
+    text-align: center;
+    color: #8c8c8c;
+}
+
+.data-browser-page .empty-state h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.data-browser-page .empty-state p {
+    font-size: 14px;
+}

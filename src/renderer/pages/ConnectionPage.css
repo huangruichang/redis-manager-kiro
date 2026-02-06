@@ -1,0 +1,10 @@
+.connection-page {
+    height: 100%;
+    padding: 24px;
+    background: #f0f2f5;
+}
+
+.connection-page .ant-spin-nested-loading,
+.connection-page .ant-spin-container {
+    height: 100%;
+}
